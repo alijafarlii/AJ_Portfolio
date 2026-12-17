@@ -77,11 +77,11 @@ document.addEventListener('DOMContentLoaded', () => {
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             filterBtns.forEach(b => {
-                b.classList.remove('bg-electric-600', 'text-white', 'border-electric-500');
+                b.classList.remove('bg-electric-600', 'text-darkbg', 'border-electric-500');
                 b.classList.add('bg-darkcard', 'text-gray-400', 'border-darkborder');
             });
 
-            btn.classList.add('bg-electric-600', 'text-white', 'border-electric-500');
+            btn.classList.add('bg-electric-600', 'text-darkbg', 'border-electric-500');
             btn.classList.remove('bg-darkcard', 'text-gray-400', 'border-darkborder');
 
             const filterValue = btn.getAttribute('data-filter');
@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             draw() {
-                ctx.fillStyle = `rgba(168, 85, 247, ${this.opacity})`;
+                ctx.fillStyle = `rgba(193, 255, 66, ${this.opacity})`;
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
                 ctx.fill();
@@ -204,7 +204,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     const distance = Math.sqrt(dx * dx + dy * dy);
 
                     if (distance < 120) {
-                        ctx.strokeStyle = `rgba(168, 85, 247, ${0.15 - distance / 1200})`;
+                        ctx.strokeStyle = `rgba(193, 255, 66, ${0.15 - distance / 1200})`;
                         ctx.lineWidth = 0.5;
                         ctx.beginPath();
                         ctx.moveTo(particle.x, particle.y);
