@@ -25,10 +25,11 @@
                         darkcard: '#141419',
                         darkborder: '#262630',
                         electric: {
-                            400: '#C084FC',
-                            500: '#A855F7',
-                            600: '#9333EA',
-                            700: '#7E22CE',
+                            300: '#E1FFA3',
+                            400: '#D5FF7A',
+                            500: '#C1FF42',
+                            600: '#B1ED32',
+                            700: '#86C415',
                         }
                     }
                 }
@@ -39,7 +40,7 @@
     <!-- Custom External Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="relative min-h-screen bg-grid-pattern selection:bg-electric-500 selection:text-white">
+<body class="relative min-h-screen bg-grid-pattern selection:bg-electric-500 selection:text-darkbg">
 
     <!-- Interactive Canvas Particle Background -->
     <canvas id="bg-canvas"></canvas>
@@ -53,7 +54,7 @@
                     <div class="w-full h-full bg-darkbg rounded-[11px] flex items-center justify-center">
                         <svg class="w-7 h-7 text-white group-hover:text-electric-400 transition-colors duration-300" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M25 75 L45 25 L58 25 L75 75 M32 58 L68 58" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M68 40 L68 70 C68 80, 58 85, 48 82" stroke="#A855F7" stroke-width="8" stroke-linecap="round" fill="none"/>
+                            <path d="M68 40 L68 70 C68 80, 58 85, 48 82" stroke="#C1FF42" stroke-width="8" stroke-linecap="round" fill="none"/>
                         </svg>
                     </div>
                 </div>
@@ -70,7 +71,7 @@
 
             <!-- Action Button & Mobile Menu Toggle -->
             <div class="flex items-center gap-4">
-                <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-white bg-electric-600 hover:bg-electric-500 hover-glow transition-all">
+                <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-darkbg bg-electric-600 hover:bg-electric-500 hover-glow transition-all">
                     <span>Hire Me</span>
                     <i class="fa-solid fa-arrow-right text-xs"></i>
                 </a>
@@ -118,7 +119,7 @@
                     </p>
 
                     <div class="flex flex-wrap items-center gap-4 pt-2">
-                        <a href="#projects" class="px-6 py-3.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-semibold text-sm hover-glow flex items-center gap-2 transition-all">
+                        <a href="#projects" class="px-6 py-3.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-darkbg font-semibold text-sm hover-glow flex items-center gap-2 transition-all">
                             <i class="fa-solid fa-code text-xs"></i>
                             <span>View Projects</span>
                         </a>
@@ -152,12 +153,12 @@
                         
                         <div class="p-5 space-y-2 text-gray-300 leading-relaxed overflow-x-auto">
                             <div><span class="text-electric-400">const</span> <span class="text-yellow-400">developer</span> = {</div>
-                            <div class="pl-4"><span class="text-purple-300">name</span>: <span class="text-green-400">'AJ'</span>,</div>
-                            <div class="pl-4"><span class="text-purple-300">role</span>: <span class="text-green-400">'Full-Stack Engineer'</span>,</div>
-                            <div class="pl-4"><span class="text-purple-300">status</span>: <span class="text-green-400">'Ready to Build'</span>,</div>
-                            <div class="pl-4"><span class="text-purple-300">stack</span>: [<span class="text-green-400">'React'</span>, <span class="text-green-400">'HTML/CSS'</span>, <span class="text-green-400">'JavaScript'</span>, <span class="text-green-400">'Python'</span>],</div>
-                            <div class="pl-4"><span class="text-purple-300">passions</span>: [<span class="text-green-400">'Gaming'</span>, <span class="text-green-400">'Clean Code'</span>, <span class="text-green-400">'UI Aesthetics'</span>],</div>
-                            <div class="pl-4"><span class="text-purple-300">getFuel</span>: () =&gt; <span class="text-green-400">'☕ Coffee & High FPS'</span></div>
+                            <div class="pl-4"><span class="text-electric-300">name</span>: <span class="text-green-400">'AJ'</span>,</div>
+                            <div class="pl-4"><span class="text-electric-300">role</span>: <span class="text-green-400">'Full-Stack Engineer'</span>,</div>
+                            <div class="pl-4"><span class="text-electric-300">status</span>: <span class="text-green-400">'Ready to Build'</span>,</div>
+                            <div class="pl-4"><span class="text-electric-300">stack</span>: [<span class="text-green-400">'React'</span>, <span class="text-green-400">'HTML/CSS'</span>, <span class="text-green-400">'JavaScript'</span>, <span class="text-green-400">'Python'</span>],</div>
+                            <div class="pl-4"><span class="text-electric-300">passions</span>: [<span class="text-green-400">'Gaming'</span>, <span class="text-green-400">'Clean Code'</span>, <span class="text-green-400">'UI Aesthetics'</span>],</div>
+                            <div class="pl-4"><span class="text-electric-300">getFuel</span>: () =&gt; <span class="text-green-400">'☕ Coffee & High FPS'</span></div>
                             <div>};</div>
                             <div class="pt-2 text-gray-500">// Run profile initialization</div>
                             <div><span class="text-electric-400">console</span>.<span class="text-blue-400">log</span>(developer.<span class="text-yellow-400">getFuel</span>());</div>
@@ -263,7 +264,7 @@
             </div>
 
             <div class="flex justify-center flex-wrap gap-2 mb-12" id="project-filters">
-                <button data-filter="all" class="filter-btn px-5 py-2 rounded-xl text-xs font-mono-code bg-electric-600 text-white border border-electric-500 transition-all">All Projects</button>
+                <button data-filter="all" class="filter-btn px-5 py-2 rounded-xl text-xs font-mono-code bg-electric-600 text-darkbg border border-electric-500 transition-all">All Projects</button>
                 <button data-filter="web" class="filter-btn px-5 py-2 rounded-xl text-xs font-mono-code bg-darkcard text-gray-400 hover:text-white border border-darkborder hover:border-electric-500/40 transition-all">Web Sites</button>
             </div>
 
@@ -468,7 +469,7 @@
                             <textarea id="message" rows="5" required placeholder="Hey AJ, I'd like to talk about..." class="w-full px-4 py-3 rounded-xl bg-darkbg border border-darkborder focus:border-electric-500 focus:outline-none text-white text-sm transition-colors resize-none"></textarea>
                         </div>
 
-                        <button type="submit" class="w-full py-4 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-semibold text-sm hover-glow transition-all flex items-center justify-center gap-2">
+                        <button type="submit" class="w-full py-4 rounded-xl bg-electric-600 hover:bg-electric-500 text-darkbg font-semibold text-sm hover-glow transition-all flex items-center justify-center gap-2">
                             <i class="fa-regular fa-paper-plane"></i>
                             <span>Send Message</span>
                         </button>
